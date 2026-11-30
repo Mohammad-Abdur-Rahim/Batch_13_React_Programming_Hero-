@@ -1,10 +1,11 @@
 #post-container{
     max-width: 1160px;
-    height: 800px;
+
     margin: 30px auto;
     display: grid;
     grid-template-columns: repeat(3,1fr);
-    gap: 20px;
+    gap: 50px;
+    
 }
 
 .post-card{
@@ -12,7 +13,7 @@ border: 1px solid lightslategray;
 border-radius: 10px;
 padding: 10px;
 box-shadow:2px 2px 2px 2px rgb(255, 208, 208) ;
-
+ height: 100%;
 
 }
 .post-card p{
