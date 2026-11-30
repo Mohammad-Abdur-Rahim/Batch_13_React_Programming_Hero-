@@ -9,5 +9,14 @@ fetch("https://jsonplaceholder.typicode.com/posts/1")
   const postData=()=>{
     fetch('https://jsonplaceholder.typicode.com/posts')
     .then((res)=> res.json())
-    .then((data)=> console.log(data));
+    .then((data)=> displayPost(data));
   };
+
+  // Display api data post ..
+
+  const displayPost = (posts)=>{
+    posts.forEach(post=>{
+        console.log(post);
+    })
+    console.log(posts);
+  }
