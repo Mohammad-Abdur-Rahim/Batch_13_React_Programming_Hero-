@@ -28,8 +28,7 @@ const displayPost = (posts) => {
         </div>
 `;
 
-// appand div
-postContainer.appendChild(postCard);
-
+    // appand div
+    postContainer.appendChild(postCard);
   });
 };
