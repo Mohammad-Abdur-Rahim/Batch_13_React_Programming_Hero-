@@ -12,12 +12,13 @@ const postData = () => {
     .then((data) => displayPost(data));
 };
 
-// 1st Get the Container where i apply design..
-const postContainer = document.getElementById("post-container");
 const displayPost = (posts) => {
+  // 1st Get the Container where i apply design..
+  const postContainer = document.getElementById("post-container");
+  postContainer.innerHTML = "";
+
   // Display api data post ..
   posts.forEach((post) => {
-
     //2nd  create Html element
     const li = document.createElement("li");
     li.innerText = post.title;
