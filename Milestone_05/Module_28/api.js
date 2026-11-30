@@ -13,7 +13,8 @@ fetch("https://jsonplaceholder.typicode.com/posts/1")
   };
 
   // Display api data post ..
-
+  const postContainer = document.getElementById('post-container');
+  console.log(postContainer);
   const displayPost = (posts)=>{
     // Get the Container where i apply design..
     posts.forEach(post=>{
