@@ -15,14 +15,9 @@ fetch("https://jsonplaceholder.typicode.com/posts/1")
   // Display api data post ..
 
   const displayPost = (posts)=>{
-    // posts.forEach(post=>{
-    //     console.log(post);
-    // })
-    // for(let post of posts){
-    //     console.log(post);
-    // }
-    for(let i=0;i<posts.length;i++){
-        console.log(posts[i]);
-    }
+    // Get the Container where i apply design..
+    posts.forEach(post=>{
+        console.log(post);
+    })
    
   }
