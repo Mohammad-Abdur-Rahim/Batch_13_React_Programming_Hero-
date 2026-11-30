@@ -13,17 +13,23 @@ const postData = () => {
 };
 
 const displayPost = (posts) => {
-  // 1st Get the Container where i apply design..
+  // 1. get the container and empty the value
   const postContainer = document.getElementById("post-container");
   postContainer.innerHTML = "";
 
-  // Display api data post ..
   posts.forEach((post) => {
-    //2nd  create Html element
-    const li = document.createElement("li");
-    li.innerText = post.title;
+    // 2 create element
+    const postCard = document.createElement("div");
+    postCard.innerHTML = `
+ <div class="post-card">
+            <h4>${post.id}</h4>
+            <h2>${post.title}</h2>
+            <p>${post.body}</p>
+        </div>
+`;
 
-    // 3rd add li into container...
-    postContainer.appendChild(li);
+// appand div
+postContainer.appendChild(postCard);
+
   });
 };

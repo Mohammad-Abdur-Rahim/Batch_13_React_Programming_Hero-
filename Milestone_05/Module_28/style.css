@@ -1,0 +1,20 @@
+#post-container{
+    max-width: 1160px;
+    height: 800px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.post-card{
+border: 1px solid lightslategray;
+border-radius: 10px;
+padding: 10px;
+box-shadow:2px 2px 2px 2px rgb(255, 208, 208) ;
+
+
+}
+.post-card p{
+    text-align: justify;
+}
