@@ -15,8 +15,14 @@ fetch("https://jsonplaceholder.typicode.com/posts/1")
   // Display api data post ..
 
   const displayPost = (posts)=>{
-    posts.forEach(post=>{
-        console.log(post);
-    })
-    console.log(posts);
+    // posts.forEach(post=>{
+    //     console.log(post);
+    // })
+    // for(let post of posts){
+    //     console.log(post);
+    // }
+    for(let i=0;i<posts.length;i++){
+        console.log(posts[i]);
+    }
+   
   }
