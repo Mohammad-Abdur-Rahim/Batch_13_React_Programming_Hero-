@@ -11,7 +11,10 @@ fetch('https://openapi.programming-hero.com/api/levels/all')
 
 // 02 Display Data ...
 const display = (item) =>{
-
+// one get container & empty
+// two every item ..
+// three create element ..
+// four append ..
 }
 
 loadLessons();
