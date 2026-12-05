@@ -30,12 +30,17 @@ const display = (items) => {
 //Displat the load Lesson Word
 const loadWord = (id) => {
 
-
   const url = `https://openapi.programming-hero.com/api/level/${id}`;
   // console.log(url);
   fetch(url)
     .then((res) => res.json())
-    .then((data1) => displayWord(data1.data));
+    .then((data1) => {
+      displayWord(data1.data)
+      const clickBtn = document.getElementById(`lesson-btn-${id}`);
+      // console.log(clickBtn);
+      clickBtn.classList.add('active');
+
+    });
 };
 
 
