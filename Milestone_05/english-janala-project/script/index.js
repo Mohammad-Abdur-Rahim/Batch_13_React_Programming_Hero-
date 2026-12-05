@@ -7,7 +7,7 @@ const loadLessons = () => {
 
 const removeActive = () => {
   const lessonButtons = document.querySelectorAll(".lesson-btn");
-  consol.log(lessonButtons);
+  // console.log(lessonButtons);
   lessonButtons.forEach((btn) => {
     btn.classList.remove("active");
   });
@@ -86,7 +86,7 @@ const displayWord = (words) => {
             <p class="text-2xl font-bangla">${word.meaning ? word.meaning : "অর্থ পাওয়া যায়নি"}/${word.pronunciation ? word.pronunciation : "উচ্চারণ পাওয়া যায়নি"}</p>
           
             <div class="flex justify-between items-center">
-              <button class="btn btn-info hover:bg-blue-600 hover:text-white">
+              <button onclick="my_modal_5.showModal()" class="btn btn-info hover:bg-blue-600 hover:text-white">
                 <i class="fa-solid fa-circle-info"></i>
               </button>
               <button  class="btn btn-info hover:bg-blue-600 hover:text-white">
