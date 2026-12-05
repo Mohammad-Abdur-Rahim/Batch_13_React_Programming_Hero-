@@ -5,6 +5,14 @@ const loadLessons = () => {
     .then((data) => display(data.data)); //actual data
 };
 
+const removeActive = () => {
+  const lessonButtons = document.querySelectorAll(".lesson-btn");
+  consol.log(lessonButtons);
+  lessonButtons.forEach((btn) => {
+    btn.classList.remove("active");
+  });
+};
+
 // 02 Display Data ...
 const display = (items) => {
   // one get container & empty
@@ -17,7 +25,7 @@ const display = (items) => {
     // three create element ..
     const btnDiv = document.createElement("div");
     btnDiv.innerHTML = `
-                    <button id='lesson-btn-${item.level_no}' onclick="loadWord(${item.level_no})" class="btn btn-outline btn-primary ">
+                    <button id='lesson-btn-${item.level_no}' onclick="loadWord(${item.level_no})" class="btn btn-outline btn-primary lesson-btn ">
                     <i class="fa-solid fa-right-from-bracket"></i> ${item.level_no} Lesson
                     </button>
               </li>
@@ -29,20 +37,19 @@ const display = (items) => {
 
 //Displat the load Lesson Word
 const loadWord = (id) => {
-
   const url = `https://openapi.programming-hero.com/api/level/${id}`;
   // console.log(url);
   fetch(url)
     .then((res) => res.json())
     .then((data1) => {
-      displayWord(data1.data)
-      const clickBtn = document.getElementById(`lesson-btn-${id}`);
+      // 1st remove all active class
+      removeActive();
+      displayWord(data1.data);
+      const clickBtn = document.getElementById(`lesson-btn-${id}`); // 2nd add korbe active class
       // console.log(clickBtn);
-      clickBtn.classList.add('active');
-
+      clickBtn.classList.add("active");
     });
 };
-
 
 const displayWord = (words) => {
   // console.log(words);
@@ -76,7 +83,7 @@ const displayWord = (words) => {
        <div class="bg-white rounded-xl shadow-lg text-center p-10 space-y-2">
             <h2 class="font-bold text-2xl">${word.word ? word.word : "শব্দ পাওয়া যায়নি"}</h2>
             <p class="font-semibold">Meaning/pronunciation</p>
-            <p class="text-2xl font-bangla">${word.meaning? word.meaning : 'অর্থ পাওয়া যায়নি'}/${word.pronunciation? word.pronunciation:"উচ্চারণ পাওয়া যায়নি"}</p>
+            <p class="text-2xl font-bangla">${word.meaning ? word.meaning : "অর্থ পাওয়া যায়নি"}/${word.pronunciation ? word.pronunciation : "উচ্চারণ পাওয়া যায়নি"}</p>
           
             <div class="flex justify-between items-center">
               <button class="btn btn-info hover:bg-blue-600 hover:text-white">
