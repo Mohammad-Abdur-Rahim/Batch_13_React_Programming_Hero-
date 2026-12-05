@@ -42,18 +42,16 @@ const displayWord = (words) => {
   const loadContainer = document.getElementById("load-container");
   loadContainer.innerHTML = "";
 
-  if(words.length == 0){
-    alert('Lesson Not Publish');
-    return ;
-  };
+  if (words.length == 0) {
+    loadContainer.innerHTML = `
+    <div class="text-center bg-sky-200 col-span-full px-5 py-10 rounded-xl space-y-5">
+            <p class="font-bangla text-2xl"> এখনো কোন <span>Lesson Update</span> করে নি</p>
+            <h2 class="text-red-400 font-bold">Select next Lesson</h2>
+          </div>
+    `;
 
-
-
-
-
-
-
-
+    return;
+  }
 
   //loop 2nd
 
