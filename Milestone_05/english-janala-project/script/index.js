@@ -42,6 +42,19 @@ const displayWord = (words) => {
   const loadContainer = document.getElementById("load-container");
   loadContainer.innerHTML = "";
 
+  if(words.length == 0){
+    alert('Lesson Not Publish');
+    return ;
+  };
+
+
+
+
+
+
+
+
+
   //loop 2nd
 
   // "id": 61,
