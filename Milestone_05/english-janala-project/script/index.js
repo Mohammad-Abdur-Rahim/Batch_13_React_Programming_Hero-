@@ -66,9 +66,9 @@ const displayWord = (words) => {
     const wordDiv = document.createElement("div");
     wordDiv.innerHTML = `
        <div class="bg-white rounded-xl shadow-lg text-center p-10 space-y-2">
-            <h2 class="font-bold text-2xl">${word.word}</h2>
+            <h2 class="font-bold text-2xl">${word.word ? word.word : "শব্দ পাওয়া যায়নি"}</h2>
             <p class="font-semibold">Meaning/pronunciation</p>
-            <p class="text-2xl font-bangla">${word.meaning}/${word.pronunciation}</p>
+            <p class="text-2xl font-bangla">${word.meaning? word.meaning : 'অর্থ পাওয়া যায়নি'}/${word.pronunciation? word.pronunciation:'ppppp'}</p>
           
             <div class="flex justify-between items-center">
               <button class="btn btn-info hover:bg-blue-600 hover:text-white">
