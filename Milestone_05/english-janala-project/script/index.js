@@ -17,7 +17,7 @@ const display = (items) => {
     // three create element ..
     const btnDiv = document.createElement("div");
     btnDiv.innerHTML = `
-                    <button class="btn btn-outline btn-primary">
+                    <button onclick="loadWord(${item.level_no})" class="btn btn-outline btn-primary">
                     <i class="fa-solid fa-right-from-bracket"></i> ${item.level_no} Lesson
                     </button>
               </li>
@@ -25,6 +25,47 @@ const display = (items) => {
     // four append ..
     levelContainer.append(btnDiv);
   }
+};
+
+//Displat the load Lesson Word
+const loadWord = (id) => {
+  const url = `https://openapi.programming-hero.com/api/level/${id}`;
+  // console.log(url);
+  fetch(url)
+    .then((res) => res.json())
+    .then((data1) => displayWord(data1.data));
+};
+
+const displayWord = (words) => {
+  // console.log(words);
+
+  const loadContainer = document.getElementById("load-container");
+  loadContainer.innerHTML = "";
+
+  //loop 2nd
+
+  words.forEach((word) => {
+    console.log(word);
+    const wordDiv = document.createElement("div");
+    wordDiv.innerHTML = `
+       <div class="bg-white rounded-xl shadow-lg text-center p-10 space-y-2">
+            <h2 class="font-bold text-2xl">Eager</h2>
+            <p class="font-semibold">meaning/prononceiation</p>
+            <p class="text-2xl font-bangla">Bnagla</p>
+            <div class="flex justify-between items-center">
+              <button class="btn btn-info hover:bg-blue-600 hover:text-white">
+                <i class="fa-solid fa-circle-info"></i>
+              </button>
+              <button  class="btn btn-info hover:bg-blue-600 hover:text-white">
+                <i class="fa-solid fa-volume"></i>
+              </button>
+            </div>
+
+          </div>
+      
+      `;
+    loadContainer.append(wordDiv);
+  });
 };
 
 loadLessons();
