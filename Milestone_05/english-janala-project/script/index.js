@@ -35,6 +35,38 @@ const display = (items) => {
   }
 };
 
+const wordDetails = async (id) => {
+  const url = `https://openapi.programming-hero.com/api/word/${id}`;
+  const res = await fetch(url);
+  const data = await res.json();
+  displayDetails(data.data);
+};
+const displayDetails = (details) => {
+  console.log(details);
+
+  const modalDetails = document.getElementById("details-container");
+  modalDetails.innerHTML = `
+
+
+ <div>
+            <h2 class="text-2xl font-bold">${details.word}<i class="fa-solid fa-microphone-lines"></i>${details.pronunciation}</h2>
+          </div>
+           <div>
+            <h2 class=" font-bold">Meaning <i class="fa-solid fa-microphone-lines"></i></h2>
+            <p> ${details.meaning}</p>
+          </div>
+          <div>
+            <h2 class=" font-bold">Example <i class="fa-solid fa-microphone-lines"></i></h2>
+            <p> ${details.sentence} </p>
+          </div>
+          <div class="mt-5">
+            <h2 class=" font-bold">Synonym <i class="fa-solid fa-microphone-lines"></i></h2>
+           <span class="btn btn-primary gap-5 space-text-2">${details.synonyms}</span>
+          </div>
+`;
+  document.getElementById("my_modal_5").showModal();
+};
+
 //Displat the load Lesson Word
 const loadWord = (id) => {
   const url = `https://openapi.programming-hero.com/api/level/${id}`;
@@ -83,10 +115,10 @@ const displayWord = (words) => {
        <div class="bg-white rounded-xl shadow-lg text-center p-10 space-y-2">
             <h2 class="font-bold text-2xl">${word.word ? word.word : "শব্দ পাওয়া যায়নি"}</h2>
             <p class="font-semibold">Meaning/pronunciation</p>
-            <p class="text-2xl font-bangla">${word.meaning ? word.meaning : "অর্থ পাওয়া যায়নি"}/${word.pronunciation ? word.pronunciation : "উচ্চারণ পাওয়া যায়নি"}</p>
+            <p class="text-2xl font-bangla">${word.meaning ? word.meaning : "অর্থ যায়নি"}/${word.pronunciation ? word.pronunciation : "উচ্চারণ পাওয়া যায়নি"}</p>
           
             <div class="flex justify-between items-center">
-              <button onclick="my_modal_5.showModal()" class="btn btn-info hover:bg-blue-600 hover:text-white">
+              <button onclick="wordDetails('${word.id}')" class="btn btn-info hover:bg-blue-600 hover:text-white">
                 <i class="fa-solid fa-circle-info"></i>
               </button>
               <button  class="btn btn-info hover:bg-blue-600 hover:text-white">
