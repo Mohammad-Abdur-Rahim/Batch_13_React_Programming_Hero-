@@ -44,14 +44,21 @@ const displayWord = (words) => {
 
   //loop 2nd
 
+  // "id": 61,
+  // "level": 5,
+  // "word": "Ancient",
+  // "meaning": "প্রাচীন",
+  // "pronunciation": "এনশিয়েন্ট"
+
   words.forEach((word) => {
     console.log(word);
     const wordDiv = document.createElement("div");
     wordDiv.innerHTML = `
        <div class="bg-white rounded-xl shadow-lg text-center p-10 space-y-2">
-            <h2 class="font-bold text-2xl">Eager</h2>
-            <p class="font-semibold">meaning/prononceiation</p>
-            <p class="text-2xl font-bangla">Bnagla</p>
+            <h2 class="font-bold text-2xl">${word.word}</h2>
+            <p class="font-semibold">Meaning/pronunciation</p>
+            <p class="text-2xl font-bangla">${word.meaning}/${word.pronunciation}</p>
+          
             <div class="flex justify-between items-center">
               <button class="btn btn-info hover:bg-blue-600 hover:text-white">
                 <i class="fa-solid fa-circle-info"></i>
