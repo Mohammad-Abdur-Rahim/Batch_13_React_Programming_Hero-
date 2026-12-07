@@ -1,23 +1,11 @@
+export default function Todo({ task, isDone }) {
+  if (isDone === true) {
+    return (
 
-export default function Todo({task,isDone}){
+        <li>1. {task}</li>
 
-    if(isDone === true){
-return(
-
-        <ol>
-            <li>1. {task}</li>
-        
-        </ol>
-    )
-
-
-    }
-    else{
-        return(
-
-            <li>{task}</li>
-
-        )
-    }
-    
+    );
+  } else {
+    return <li>{task}</li>;
+  }
 }
