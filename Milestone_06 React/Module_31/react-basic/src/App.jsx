@@ -4,10 +4,26 @@ function App() {
   return (
     <>
       <h2>This is the App Component</h2>
+
       <Test />
+      <Player name='Shakib' runs='100'></Player>
     </>
   );
 }
+
+function Player ({name, runs}) {
+  return (
+
+<div className="player-info">
+  <h3>Name : {name}</h3>
+  <p>Runs : {runs}</p>
+</div>
+
+
+  )
+};
+
+
 
 function Test() {
   return (

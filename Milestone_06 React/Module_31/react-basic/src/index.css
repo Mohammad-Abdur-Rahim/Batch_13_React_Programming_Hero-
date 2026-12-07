@@ -109,3 +109,10 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.player-info{
+
+border:#d4ff3a solid 1px;
+margin-top: 20px;
+
+
+}

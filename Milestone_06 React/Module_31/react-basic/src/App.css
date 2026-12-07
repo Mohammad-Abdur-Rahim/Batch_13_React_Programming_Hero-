@@ -183,6 +183,14 @@
   }
 }
 .student-info{
-  border: 1px solid #ccc;
-  padding: 10px;
+  border: 1px solid #cccccc;
+  padding-top: 100px;
+  
+}
+.player-info{
+
+border: 1px solid #ffdb3d;
+  padding: 100px;
+  border-radius: 10px;
+
 }
