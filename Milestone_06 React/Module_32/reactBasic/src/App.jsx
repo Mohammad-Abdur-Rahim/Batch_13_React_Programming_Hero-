@@ -5,19 +5,13 @@ import { Suspense } from "react";
 import Friends from "./Friends";
 import Players from "./Players";
 
-
-const fetchFriend = async()=>{
-const res = await fetch('https://jsonplaceholder.typicode.com/users');
-return res.json();
-
-}
-
+const fetchFriend = async () => {
+  const res = await fetch("https://jsonplaceholder.typicode.com/users");
+  return res.json();
+};
 
 function App() {
-
-
-const friendsPromise = fetchFriend() ;
-
+  const friendsPromise = fetchFriend();
 
   function handleClick() {
     alert("Normal Fn Call");
@@ -54,14 +48,16 @@ const friendsPromise = fetchFriend() ;
       <Batsman></Batsman>
       <br></br>
 
-    {/* // Load Data or Fetch Data ............... */}
+      {/* // Load Data or Fetch Data ............... */}
       <Suspense fallback={<h1>Friends Loading.....</h1>}>
-      <Friends friendsPromise={friendsPromise}></Friends>
+        <Friends friendsPromise={friendsPromise}></Friends>
       </Suspense>
-<br />
-<Players></Players>
+      <br />
+      <Players></Players>
     </>
   );
 }
 
 export default App;
+
+// Must Read React Documentation........
