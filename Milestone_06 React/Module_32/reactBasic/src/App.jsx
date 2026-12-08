@@ -1,5 +1,6 @@
 import './App.css'
 import Counter from './Counter';
+import Batsman from './Batsman';
 
 function App() {
   
@@ -29,6 +30,9 @@ function App() {
         </div><br></br>
 
         <Counter></Counter>
+
+        <br />
+        <Batsman></Batsman>
         
     </>
   )
