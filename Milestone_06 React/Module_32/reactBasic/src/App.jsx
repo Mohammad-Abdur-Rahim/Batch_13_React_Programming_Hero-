@@ -3,6 +3,7 @@ import Counter from "./Counter";
 import Batsman from "./Batsman";
 import { Suspense } from "react";
 import Friends from "./Friends";
+import Players from "./Players";
 
 
 const fetchFriend = async()=>{
@@ -57,6 +58,8 @@ const friendsPromise = fetchFriend() ;
       <Suspense fallback={<h1>Friends Loading.....</h1>}>
       <Friends friendsPromise={friendsPromise}></Friends>
       </Suspense>
+<br />
+<Players></Players>
     </>
   );
 }
