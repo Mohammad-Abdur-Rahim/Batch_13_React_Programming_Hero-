@@ -1,4 +1,5 @@
 import './App.css'
+import Counter from './Counter';
 
 function App() {
   
@@ -25,7 +26,9 @@ function App() {
 
           <button className='btn' onClick={()=>handleAdd5(13)}>Added 5</button>
 
-        </div>
+        </div><br></br>
+
+        <Counter></Counter>
         
     </>
   )
