@@ -182,3 +182,8 @@
     border-right-color: var(--border);
   }
 }
+.btn{
+  border: 1px solid yellow;
+  padding: 15px;
+  margin-left: 10px;
+}
