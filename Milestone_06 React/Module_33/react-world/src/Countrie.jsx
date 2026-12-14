@@ -1,21 +1,17 @@
 import { useState } from "react";
 import "./Countrie.css";
-const Countrie = ({ country , handleVisitedCountries }) => {
+const Countrie = ({ country, handleVisitedCountries }) => {
   // console.log(country.name.common);
   // console.log(handleVisitedCountries);
 
-
-
-
-  const [visited,setVisited]=useState(false);
+  const [visited, setVisited] = useState(false);
   const handleVisited = () => {
-    setVisited(!visited)
-    handleVisitedCountries(country);
+    setVisited(!visited);
+    handleVisitedCountries(country, !visited);
   };
 
-  
   return (
-    <div className={`country ${visited && 'country-visited'}`}>
+    <div className={`country ${visited && "country-visited"}`}>
       <img src={country.flags.flags.png} alt="" />
       <h2>Country : {country.name.common} </h2>
       <p>Population : {country.population.population}</p>
@@ -24,7 +20,7 @@ const Countrie = ({ country , handleVisitedCountries }) => {
         {country.area.area > 30000 ? " Big Country" : " Small Country"}
       </p>
       <button onClick={() => handleVisited()} className="btn-handle">
-       {visited?'Visited':'Not Visited'}
+        {visited ? "Visited" : "Not Visited"}
       </button>
     </div>
   );
