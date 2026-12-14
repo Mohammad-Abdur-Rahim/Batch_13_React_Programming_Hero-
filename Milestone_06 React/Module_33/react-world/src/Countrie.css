@@ -22,3 +22,6 @@
     border-radius: 10px;
     cursor: pointer;
 }
+.country-visited{
+    background-color: rgb(255, 140, 140);
+}

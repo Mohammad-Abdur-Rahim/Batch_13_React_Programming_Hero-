@@ -10,7 +10,7 @@ const Countrie = ({ country }) => {
 
   
   return (
-    <div className="country">
+    <div className={`country ${visited && 'country-visited'}`}>
       <img src={country.flags.flags.png} alt="" />
       <h2>Country : {country.name.common} </h2>
       <p>Population : {country.population.population}</p>
