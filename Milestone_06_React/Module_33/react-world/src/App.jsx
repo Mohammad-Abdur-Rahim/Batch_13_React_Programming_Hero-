@@ -12,7 +12,7 @@ function App() {
     <>
       <div>
         <h1>Module 33 Setup Done</h1>
-        {/* // 2nd step pass api */}
+        {/* // 2nd step pass api ok */}
         <Suspense fallback={<h2>Loading .......</h2>}>
         <Countries countries_Promise={countries_Promise}></Countries>
         </Suspense>
