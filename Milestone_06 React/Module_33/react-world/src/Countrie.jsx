@@ -1,11 +1,16 @@
 import { useState } from "react";
 import "./Countrie.css";
-const Countrie = ({ country }) => {
+const Countrie = ({ country , handleVisitedCountries }) => {
   // console.log(country.name.common);
-  const [visited,setVisited]=useState(false);
+  // console.log(handleVisitedCountries);
 
+
+
+
+  const [visited,setVisited]=useState(false);
   const handleVisited = () => {
     setVisited(!visited)
+    handleVisitedCountries(country);
   };
 
   
