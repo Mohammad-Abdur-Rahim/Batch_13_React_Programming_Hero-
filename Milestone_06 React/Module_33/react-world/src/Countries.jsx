@@ -17,6 +17,11 @@ const Countries = ({ countries_Promise }) => {
     <div>
       <h1>Countries Length : {api_Countries.length}</h1>
       <h2>Total Country Visited : {visitedCountries.length}</h2>
+      <ol className="ol-design">
+        {
+          visitedCountries.map((visited)=> <li>{visited.name.common}</li>)
+        }
+      </ol>
       <div className="countries">
         {api_Countries.map((country) => (
           <Countrie key={country.ccn3.ccn3} country={country} handleVisitedCountries={handleVisitedCountries}></Countrie>
