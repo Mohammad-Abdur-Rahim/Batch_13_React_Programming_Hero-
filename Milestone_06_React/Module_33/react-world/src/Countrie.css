@@ -1,0 +1,52 @@
+.country{
+    border: 2px solid sandybrown;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.country img{
+    width: 300px;
+    height: 200px;
+}
+.countries {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .countries {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .country img{
+    width: 250px;
+    height: 150px;
+}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .countries {
+    grid-template-columns: 1fr;
+  }
+}
+.btn-handle{
+    background: #000000;
+    padding: 10px;
+    color: white;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.country-visited{
+    background-color: rgb(255, 140, 140);
+}
+.ol-design{
+    background: #c9ff82;
+    text-align: left;
+    padding: 30px;
+    padding-left: 40px;
+    border-radius: 10px;
+}
