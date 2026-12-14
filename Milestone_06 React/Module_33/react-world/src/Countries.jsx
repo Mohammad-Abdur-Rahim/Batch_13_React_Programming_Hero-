@@ -1,5 +1,7 @@
 import { use } from "react";
-import Country from "./country";
+import Countrie from "./Countrie";
+
+
 
 // 3rd step receive data distructure & Load ....
 const Countries = ({countries_Promise}) => {
@@ -8,7 +10,7 @@ const Countries = ({countries_Promise}) => {
     <div>
       <h1>Countries Length : {api_Countries.length}</h1>
       {
-        api_Countries.map((country) => <Country country={country}></Country>)
+        api_Countries.map((country)=><Countrie country={country}></Countrie>)
       }
     </div>
   );
