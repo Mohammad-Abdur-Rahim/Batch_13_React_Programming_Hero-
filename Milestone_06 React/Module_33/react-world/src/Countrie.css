@@ -4,8 +4,21 @@
     padding: 20px;
     border-radius: 20px;
 }
+.country img{
+    width: 300px;
+    height: 200px;
+}
 .countries{
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 20px;
+}
+.btn-handle{
+    background: #000000;
+    padding: 10px;
+    color: white;
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 10px;
+    cursor: pointer;
 }
