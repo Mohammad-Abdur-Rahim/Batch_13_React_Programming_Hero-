@@ -5,12 +5,7 @@ const Countrie = ({ country }) => {
   const [visited,setVisited]=useState(false);
 
   const handleVisited = () => {
-    if(visited){
-      setVisited(false)
-    }
-    else{
-      setVisited(true)
-    }
+    setVisited(visited?false:true)
   };
 
   
