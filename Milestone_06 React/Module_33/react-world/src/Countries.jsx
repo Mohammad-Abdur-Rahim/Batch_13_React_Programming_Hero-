@@ -1,17 +1,18 @@
 import { use } from "react";
 import Countrie from "./Countrie";
-
-
+import "./Countrie.css";
 
 // 3rd step receive data distructure & Load ....
-const Countries = ({countries_Promise}) => {
+const Countries = ({ countries_Promise }) => {
   const api_Countries = use(countries_Promise);
   return (
     <div>
       <h1>Countries Length : {api_Countries.length}</h1>
-      {
-        api_Countries.map((country)=><Countrie country={country}></Countrie>)
-      }
+      <div className="countries">
+        {api_Countries.map((country) => (
+          <Countrie key={country.ccn3.ccn3} country={country}></Countrie>
+        ))}
+      </div>
     </div>
   );
 };
