@@ -2,7 +2,6 @@ import { Suspense } from "react";
 import "./App.css";
 import Daisy_Nav from "./components/daisyNav/Daisy_Nav";
 import Pricing_Options from "./components/Pricing_Options";
-
 import {
   CartesianGrid,
   Legend,
@@ -19,11 +18,9 @@ const data = [
   { name: "Apr", uv: 700, pv: 600 },
   { name: "May", uv: 600, pv: 750 },
 ];
-
 const pricing_Promise = fetch("public/pricing_Data.json").then((res) =>
   res.json(),
 );
-
 function App() {
   return (
     <>
