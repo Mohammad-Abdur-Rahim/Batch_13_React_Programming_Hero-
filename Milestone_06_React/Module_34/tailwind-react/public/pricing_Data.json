@@ -1,61 +1,59 @@
 
-{
-  "additionalServices": [
-    {
-      "id": 1,
-      "name": "WordPress Bug Fixing",
-      "price": 49,
-      "billingType": "starting-from",
-      "description": "Fix WordPress errors, layout issues and plugin conflicts."
-    },
-    {
-      "id": 2,
-      "name": "Elementor Landing Page",
-      "price": 99,
-      "billingType": "starting-from",
-      "description": "Professional and conversion-focused Elementor landing page."
-    },
-    {
-      "id": 3,
-      "name": "Website Speed Optimization",
-      "price": 149,
-      "billingType": "starting-from",
-      "description": "Improve loading speed, Core Web Vitals and website performance."
-    },
-    {
-      "id": 4,
-      "name": "WordPress Migration",
-      "price": 99,
-      "billingType": "starting-from",
-      "description": "Move your WordPress website to a new hosting provider."
-    },
-    {
-      "id": 5,
-      "name": "WooCommerce Development",
-      "price": 199,
-      "billingType": "starting-from",
-      "description": "Build and customize an online store using WooCommerce."
-    },
-    {
-      "id": 6,
-      "name": "Custom Gutenberg Block",
-      "price": 149,
-      "billingType": "starting-from",
-      "description": "Develop reusable custom Gutenberg blocks with editor controls."
-    },
-    {
-      "id": 7,
-      "name": "Custom WordPress Plugin",
-      "price": 249,
-      "billingType": "starting-from",
-      "description": "Develop custom WordPress plugins based on business requirements."
-    },
-    {
-      "id": 8,
-      "name": "WordPress Maintenance",
-      "price": 49,
-      "billingType": "monthly",
-      "description": "Regular updates, backups, security checks and technical maintenance."
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "name": "WordPress Bug Fixing",
+    "price": 49,
+    "billingType": "starting-from",
+    "description": "Fix WordPress errors, layout issues and plugin conflicts."
+  },
+  {
+    "id": 2,
+    "name": "Elementor Landing Page",
+    "price": 99,
+    "billingType": "starting-from",
+    "description": "Professional and conversion-focused Elementor landing page."
+  },
+  {
+    "id": 3,
+    "name": "Website Speed Optimization",
+    "price": 149,
+    "billingType": "starting-from",
+    "description": "Improve loading speed, Core Web Vitals and website performance."
+  },
+  {
+    "id": 4,
+    "name": "WordPress Migration",
+    "price": 99,
+    "billingType": "starting-from",
+    "description": "Move your WordPress website to a new hosting provider."
+  },
+  {
+    "id": 5,
+    "name": "WooCommerce Development",
+    "price": 199,
+    "billingType": "starting-from",
+    "description": "Build and customize an online store using WooCommerce."
+  },
+  {
+    "id": 6,
+    "name": "Custom Gutenberg Block",
+    "price": 149,
+    "billingType": "starting-from",
+    "description": "Develop reusable custom Gutenberg blocks with editor controls."
+  },
+  {
+    "id": 7,
+    "name": "Custom WordPress Plugin",
+    "price": 249,
+    "billingType": "starting-from",
+    "description": "Develop custom WordPress plugins based on business requirements."
+  },
+  {
+    "id": 8,
+    "name": "WordPress Maintenance",
+    "price": 49,
+    "billingType": "monthly",
+    "description": "Regular updates, backups, security checks and technical maintenance."
+  }
+]
