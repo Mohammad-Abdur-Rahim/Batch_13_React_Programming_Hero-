@@ -17,9 +17,10 @@ function App() {
     <>
       <Navbar />
       <Suspense fallback={<span className="loading loading-infinity loading-4xl"></span>}>
+      <Hero/>
         <Players playerPromise={playerPromise} />
       </Suspense>
-      <Hero/>
+      
     </>
   );
 }
