@@ -5,10 +5,10 @@ import Players from "./components/players/Players";
 import Hero from "./components/navbar/Hero";
 
 // Fetch json Data from public folder step : 01
-const fetchPlayer= async () => {
-  const res = await fetch('/data.json');
+const fetchPlayer = async () => {
+  const res = await fetch("/data.json");
   return res.json();
-}
+};
 
 function App() {
   // create promise and send Players component  step : 02
@@ -16,11 +16,14 @@ function App() {
   return (
     <>
       <Navbar />
-      <Suspense fallback={<span className="loading loading-infinity loading-4xl"></span>}>
-      <Hero/>
+      <Hero />
+      <Suspense
+        fallback={
+          <span className="loading loading-infinity loading-4xl"></span>
+        }
+      >
         <Players playerPromise={playerPromise} />
       </Suspense>
-      
     </>
   );
 }
