@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import "./App.css";
 import Navbar from "./components/navbar/Navbar";
 import Players from "./components/players/Players";
+import Hero from "./components/navbar/Hero";
 
 // Fetch json Data from public folder step : 01
 const fetchPlayer= async () => {
@@ -18,6 +19,7 @@ function App() {
       <Suspense fallback={<span className="loading loading-infinity loading-4xl"></span>}>
         <Players playerPromise={playerPromise} />
       </Suspense>
+      <Hero/>
     </>
   );
 }

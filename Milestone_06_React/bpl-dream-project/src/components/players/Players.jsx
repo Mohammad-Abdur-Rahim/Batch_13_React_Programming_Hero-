@@ -5,7 +5,7 @@ const Players = ({playerPromise}) => {
     console.log(players_Data);
     return (
         <div>
-            players : {players_Data.length}
+           
         </div>
     );
 };
