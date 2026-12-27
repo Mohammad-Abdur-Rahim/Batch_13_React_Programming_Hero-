@@ -1,34 +1,23 @@
+import { Suspense } from "react";
 import "./App.css";
+import Navbar from "./components/navbar/Navbar";
+import Players from "./components/players/Players";
+
+// Fetch json Data from public folder step : 01
+const fetchPlayer= async () => {
+  const res = await fetch('/data.json');
+  return res.json();
+}
 
 function App() {
+  // create promise and send Players component  step : 02
+  const playerPromise = fetchPlayer();
   return (
     <>
-      <section id="center">
-        <div>
-          <h1 className="text-3xl font-bold text-amber-500">
-            Bpl player project setup
-          </h1>
-        </div>
-        <div className="card bg-base-100 w-96 shadow-sm">
-          <figure>
-            <img
-              src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-              alt="Shoes"
-            />
-          </figure>
-          <div className="card-body">
-            <h2 className="card-title">Card Title</h2>
-            <p>
-              A card component has a figure, a body part, and inside body there
-              are title and actions parts
-            </p>
-            <div className="card-actions justify-end">
-              <button className="btn btn-primary">Buy Now</button>
-            </div>
-          </div>
-        </div>
-        <div></div>
-      </section>
+      <Navbar />
+      <Suspense fallback={<span className="loading loading-infinity loading-4xl"></span>}>
+        <Players playerPromise={playerPromise} />
+      </Suspense>
     </>
   );
 }

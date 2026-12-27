@@ -1,0 +1,203 @@
+
+[
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 9.8,
+    "batstyle": "Left Handed",
+    "bowlingStyle": "Slow Left Arm Orthodox",
+    "price": 20000,
+    "playerImage": "https://i.ibb.co.com/0ygG61kC/Shakib-a-d-d.webp"
+  },
+  {
+    "playerName": "Litton Das",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicket-Keeper",
+    "rating": 8.8,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 15000,
+    "playerImage": "https://i.ibb.co.com/WWVRFQtg/liton.jpg"
+  },
+  {
+    "playerName": "Mushfiqur Rahim",
+    "playerCountry": "Bangladesh",
+    "playerType": "Wicket-Keeper",
+    "rating": 9.2,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 14000,
+    "playerImage": "https://i.ibb.co.com/0j93txf7/suriya.jpg"
+  },
+  {
+    "playerName": "Mehidy Hasan Miraz",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-Rounder",
+    "rating": 9.1,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 16000,
+    "playerImage": "https://i.ibb.co.com/0R0SzpQq/miraj.jpg"
+  },
+  {
+    "playerName": "Taskin Ahmed",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 9.0,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Fast",
+    "price": 17000,
+    "playerImage": "https://i.ibb.co.com/TBRxHvky/taskin.jpg"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerType": "Bowler",
+    "rating": 9.3,
+    "batstyle": "Left Handed",
+    "bowlingStyle": "Left Arm Medium Fast",
+    "price": 19000,
+    "playerImage": "https://i.ibb.co.com/BH6wB2R2/mustafizur-rahman.jpg"
+  },
+  {
+    "playerName": "Towhid Hridoy",
+    "playerCountry": "Bangladesh",
+    "playerType": "Batter",
+    "rating": 8.9,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 12000,
+    "playerImage": "https://i.ibb.co.com/JFRL6GMp/tawhid.jpg"
+  },
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batter",
+    "rating": 9.9,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Medium",
+    "price": 20000,
+    "playerImage": "https://i.ibb.co.com/0jbqZPHY/virat.jpg"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerType": "Batter",
+    "rating": 9.7,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 19000,
+    "playerImage": "https://i.ibb.co.com/vCyhYpxK/rohit-sarma.jpg"
+  },
+  {
+    "playerName": "Shubman Gill",
+    "playerCountry": "India",
+    "playerType": "Batter",
+    "rating": 9.5,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 18000,
+    "playerImage": "https://i.ibb.co.com/mC1zRzmj/gill.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 9.9,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Fast",
+    "price": 20000,
+    "playerImage": "https://i.ibb.co.com/WNRh1kqF/bumrah.jpg"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "playerType": "All-Rounder",
+    "rating": 9.6,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Medium Fast",
+    "price": 18000,
+    "playerImage": "https://i.ibb.co.com/Zp2rLtCp/hardik.jpg"
+  },
+  {
+    "playerName": "Ravindra Jadeja",
+    "playerCountry": "India",
+    "playerType": "All-Rounder",
+    "rating": 9.5,
+    "batstyle": "Left Handed",
+    "bowlingStyle": "Slow Left Arm Orthodox",
+    "price": 17000,
+    "playerImage": "https://i.ibb.co.com/ccCWK6Gv/jadeja.jpg"
+  },
+  {
+    "playerName": "Suryakumar Yadav",
+    "playerCountry": "India",
+    "playerType": "Batter",
+    "rating": 9.4,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Medium",
+    "price": 16000,
+    "playerImage": "https://i.ibb.co.com/0j93txf7/suriya.jpg"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batter",
+    "rating": 9.8,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Off Break",
+    "price": 19000,
+    "playerImage": "https://i.ibb.co.com/sJNB9zV4/joe-root.jpg"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerType": "Wicket-Keeper",
+    "rating": 9.6,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Medium",
+    "price": 20000,
+    "playerImage": "https://i.ibb.co.com/hFM6sYQW/jos-buttler.jpg"
+  },
+  {
+    "playerName": "Harry Brook",
+    "playerCountry": "England",
+    "playerType": "Batter",
+    "rating": 9.5,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Medium",
+    "price": 17000,
+    "playerImage": "https://i.ibb.co.com/XfZx0F69/brook.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-Rounder",
+    "rating": 9.7,
+    "batstyle": "Left Handed",
+    "bowlingStyle": "Right Arm Fast Medium",
+    "price": 19000,
+    "playerImage": "https://i.ibb.co.com/67BX3Yc8/ben-stoke.jpg"
+  },
+  {
+    "playerName": "Jofra Archer",
+    "playerCountry": "England",
+    "playerType": "Bowler",
+    "rating": 9.4,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Fast",
+    "price": 16000,
+    "playerImage": "https://i.ibb.co.com/wrQJHZW9/jofra.jpg"
+  },
+  {
+    "playerName": "Adil Rashid",
+    "playerCountry": "England",
+    "playerType": "Bowler",
+    "rating": 9.2,
+    "batstyle": "Right Handed",
+    "bowlingStyle": "Right Arm Leg Break",
+    "price": 14000,
+    "playerImage": "https://i.ibb.co.com/kssPHmbn/rasid.jpg"
+  }
+]
