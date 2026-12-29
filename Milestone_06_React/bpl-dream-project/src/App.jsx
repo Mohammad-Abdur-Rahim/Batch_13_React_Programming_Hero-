@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 import "./App.css";
 import Navbar from "./components/navbar/Navbar";
 import Players from "./components/players/Players";
@@ -13,9 +13,10 @@ const fetchPlayer = async () => {
 function App() {
   // create promise and send Players component  step : 02
   const playerPromise = fetchPlayer();
+  const [coin,setCoins]=useState(48000);
   return (
     <>
-      <Navbar />
+      <Navbar coin={coin} />
       <Hero />
       <Suspense
         fallback={

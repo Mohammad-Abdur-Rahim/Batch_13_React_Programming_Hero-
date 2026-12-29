@@ -52,7 +52,7 @@ const Card = ({ player }) => {
           <div className="flex justify-between items-center gap-3 ">
             <div className="">
               <p className=" font-bold">
-                Price: $<span>{player.price}</span>
+                Price: $ <span>{player.price}</span>
               </p>
             </div>
             <div>
