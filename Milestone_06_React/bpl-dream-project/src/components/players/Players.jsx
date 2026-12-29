@@ -1,21 +1,39 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import Available from "../available/Available";
 const Players = ({ playerPromise }) => {
   const players_Data = use(playerPromise);
   console.log(players_Data);
+
+  const [selected, setSelected] = useState(true);
+  console.log(selected, "selected");
   return (
     <>
       <div className="flex justify-between items-center w-10/12 mx-auto pt-10 md:pt-20">
         <div>
-          <h2 className="font-bold text-sm md:text-2xl">Available Players</h2>
+          {selected === true ? (
+            <h2 className="font-bold text-sm md:text-2xl">Available Players</h2>
+          ) : (
+            <h2 className="font-bold text-sm md:text-2xl">
+              Selected Players(2/0)
+            </h2>
+          )}
         </div>
-        <div className="space-x-2 md:space-x-5">
-          <button className="btn btn-warning text-black font-medium  text-sm md:text-xl">
+
+        {/* // Functional btn ...................... */}
+        <div className="space-x-2 md:space-x-2">
+          <button
+            onClick={() => setSelected(true)}
+            className={`btn ${selected === true ? "bg-[#FCBA0B]" : " "} text-black font-medium  text-sm md:text-xl`}
+          >
             Available
           </button>
-          <button className="btn text-black font-medium  text-sm md:text-xl">
+          <button
+            onClick={() => setSelected(false)}
+            className={`btn ${selected === false ? "bg-[#FCBA0B]" : " "} text-black font-medium  text-sm md:text-xl`}
+          >
             Selected (<span>0</span>)
           </button>
+          {/* // Functional btn ...................... */}
         </div>
       </div>
       <Available players_Data={players_Data} />
