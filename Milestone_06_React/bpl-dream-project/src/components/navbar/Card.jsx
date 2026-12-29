@@ -5,7 +5,7 @@ import { TiStarHalfOutline } from "react-icons/ti";
 const Card = ({ player }) => {
   return (
     <div>
-      <div className="card bg-base-100 w-96 border border-gray-300 shadow-sm p-3">
+      <div className="card bg-base-100 w-92 border border-gray-300 shadow-sm p-3">
         <figure>
           <img
             className="w-87.5 h-62.5 object-cover rounded-xl"
