@@ -1,5 +1,6 @@
 import React, { use, useState } from "react";
 import Available from "../available/Available";
+import Selected from "../selected/Selected";
 const Players = ({ playerPromise }) => {
   const players_Data = use(playerPromise);
   console.log(players_Data);
@@ -36,7 +37,15 @@ const Players = ({ playerPromise }) => {
           {/* // Functional btn ...................... */}
         </div>
       </div>
-      <Available players_Data={players_Data} />
+
+      {selected === true ? (
+        <Available players_Data={players_Data} />
+      ) : (
+        <Selected></Selected>
+      )}
+
+      {/* <Available players_Data={players_Data} />
+      <Selected></Selected> */}
     </>
   );
 };
