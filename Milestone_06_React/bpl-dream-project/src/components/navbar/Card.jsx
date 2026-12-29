@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaUser } from "react-icons/fa";
 import { FaRegFlag } from "react-icons/fa6";
 import { TiStarHalfOutline } from "react-icons/ti";
 const Card = ({ player }) => {
+  const [isSelected, setIsSelected] = useState(false);
   return (
     <div className="card bg-base-100 border border-gray-300 shadow-sm p-3">
       <figure>
@@ -55,8 +56,13 @@ const Card = ({ player }) => {
               </p>
             </div>
             <div>
-              <button className=" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#0066ff]  hover:bg-[#f73b35] hover:scale-105 transition-all duration-300">
-                Choose Player
+              <button
+                onClick={() => setIsSelected(!isSelected)}
+                // disabled={isSelected}
+                className={`" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#0066ff]  hover:bg-[#f73b35] hover:scale-105 transition-all duration-300" ${isSelected ? 'bg-[#f73b35] hover:bg-[#0066ff]':'bg-[#0066ff] hover:bg-[#f73b35]'}`}
+              >
+                
+                {isSelected === true ? "Selected " : "Choose Player"}
               </button>
             </div>
           </div>
