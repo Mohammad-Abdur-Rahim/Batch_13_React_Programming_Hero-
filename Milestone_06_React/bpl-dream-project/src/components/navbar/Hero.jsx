@@ -13,14 +13,14 @@ const Hero = () => {
         alt=""
         className="w-full h-full object-cover"
       />
-  <div className="hero-content text-neutral-content text-center">
+  <div className="hero-content text-neutral-content text-center p-10">
     <div className="">
         <img src={cricket} alt="Cricket" className="mx-auto mb-5" />
-      <h1 className="mb-5 text-5xl font-bold">Assemble Your Ultimate Dream 11 Cricket Team</h1>
+      <h1 className="mb-5 text-3xl md:text-5xl  font-bold">Assemble Your Ultimate Dream 11 Cricket Team</h1>
       <p className="mb-5">
         Beyond Boundaries Beyond Limits
       </p>
-      <button className="btn btn-warning text-black font-bold text-xl">Claim Free Credit</button>
+      <button className="btn btn-warning text-black font-bold  text-sm md:text-xl">Claim Free Credit</button>
     </div>
   </div>
 </div>
