@@ -56,7 +56,7 @@ const Card = ({ player }) => {
                 </p>
               </div>
               <div>
-                <button className=" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#f73b35]">
+                <button className=" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#0066ff]  hover:bg-[#f73b35] hover:scale-105 transition-all duration-300">
                   Choose Player
                 </button>
               </div>
