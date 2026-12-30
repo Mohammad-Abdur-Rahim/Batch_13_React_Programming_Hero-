@@ -2,8 +2,15 @@ import React, { useState } from "react";
 import { FaUser } from "react-icons/fa";
 import { FaRegFlag } from "react-icons/fa6";
 import { TiStarHalfOutline } from "react-icons/ti";
-const Card = ({ player }) => {
+const Card = ({ player, setCoins ,coin }) => {
   const [isSelected, setIsSelected] = useState(false);
+
+  const handleChosePlayer = () => {
+    alert(`${player.playerName} is Selected`)
+    setIsSelected(isSelected);
+    let newCoin
+    setCoins(coin - player.price);
+  };
   return (
     <div className="card bg-base-100 border border-gray-300 shadow-sm p-3">
       <figure>
@@ -57,11 +64,10 @@ const Card = ({ player }) => {
             </div>
             <div>
               <button
-                onClick={() => setIsSelected(!isSelected)}
+                onClick={handleChosePlayer}
                 // disabled={isSelected}
-                className={`" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#0066ff]  hover:bg-[#f73b35] hover:scale-105 transition-all duration-300" ${isSelected ? 'bg-[#f73b35] hover:bg-[#0066ff]':'bg-[#0066ff] hover:bg-[#f73b35]'}`}
+                className={`" border border-gray-300 px-3 py-1 rounded-md  text-white font-bold cursor-pointer bg-[#0066ff]  hover:bg-[#f73b35] hover:scale-105 transition-all duration-300" ${isSelected ? "bg-[#f73b35] hover:bg-[#0066ff]" : "bg-[#0066ff] hover:bg-[#f73b35]"}`}
               >
-                
                 {isSelected === true ? "Selected " : "Choose Player"}
               </button>
             </div>

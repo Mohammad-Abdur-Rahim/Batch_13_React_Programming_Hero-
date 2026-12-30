@@ -23,7 +23,7 @@ function App() {
           <span className="loading loading-infinity loading-4xl"></span>
         }
       >
-        <Players playerPromise={playerPromise} />
+        <Players playerPromise={playerPromise} coin={coin} setCoins={setCoins} />
       </Suspense>
     </>
   );

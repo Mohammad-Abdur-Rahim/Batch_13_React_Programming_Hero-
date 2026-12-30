@@ -1,7 +1,7 @@
 import React, { use, useState } from "react";
 import Available from "../available/Available";
 import Selected from "../selected/Selected";
-const Players = ({ playerPromise }) => {
+const Players = ({ playerPromise ,setCoins,coin }) => {
   const players_Data = use(playerPromise);
   console.log(players_Data);
 
@@ -39,7 +39,7 @@ const Players = ({ playerPromise }) => {
       </div>
 
       {selected === true ? (
-        <Available players_Data={players_Data} />
+        <Available players_Data={players_Data} coin={coin} setCoins={setCoins} />
       ) : (
         <Selected></Selected>
       )}
