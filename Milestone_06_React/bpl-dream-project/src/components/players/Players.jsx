@@ -16,7 +16,7 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
             <h2 className="font-bold text-sm md:text-2xl">Available Players</h2>
           ) : (
             <h2 className="font-bold text-sm md:text-2xl">
-              Selected Players(2/0)
+              Selected Players({selectedPlayers.length}/{players_Data.length})
             </h2>
           )}
         </div>
@@ -34,7 +34,7 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
             selectedPlayers={selectedPlayers}
             className={`btn ${selected === false ? "bg-[#FCBA0B]" : " "} text-black font-medium  text-sm md:text-xl`}
           >
-            Selected (<span>0</span>)
+            Selected (<span>{selectedPlayers.length}</span>)
           </button>
           {/* // Functional btn ...................... */}
         </div>
