@@ -43,7 +43,7 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
       {selected === true ? (
         <Available players_Data={players_Data} coin={coin} setCoins={setCoins} selectedPlayers={selectedPlayers} setSelectedPlayers={setSelectedPlayers}/>
       ) : (
-        <Selected selectedPlayers={selectedPlayers}></Selected>
+        <Selected selectedPlayers={selectedPlayers} setSelectedPlayers={setSelectedPlayers} coin={coin} setCoins={setCoins}></Selected>
       )}
 
       {/* <Available players_Data={players_Data} />
