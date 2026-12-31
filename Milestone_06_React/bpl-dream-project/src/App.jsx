@@ -13,7 +13,7 @@ const fetchPlayer = async () => {
 function App() {
   // create promise and send Players component  step : 02
   const playerPromise = fetchPlayer();
-  const [coin,setCoins]=useState(48000);
+  const [coin,setCoins]=useState(29000);
   return (
     <>
       <Navbar coin={coin} />
