@@ -7,6 +7,7 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
 
   const [selected, setSelected] = useState(true);
   console.log(selected, "selected");
+  const [selectedPlayers,setSelectedPlayers]=useState([]);
   return (
     <>
       <div className="flex justify-between items-center w-10/12 mx-auto pt-10 md:pt-20">
@@ -30,6 +31,7 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
           </button>
           <button
             onClick={() => setSelected(false)}
+            selectedPlayers={selectedPlayers}
             className={`btn ${selected === false ? "bg-[#FCBA0B]" : " "} text-black font-medium  text-sm md:text-xl`}
           >
             Selected (<span>0</span>)
@@ -39,9 +41,9 @@ const Players = ({ playerPromise ,setCoins,coin }) => {
       </div>
 
       {selected === true ? (
-        <Available players_Data={players_Data} coin={coin} setCoins={setCoins} />
+        <Available players_Data={players_Data} coin={coin} setCoins={setCoins} selectedPlayers={selectedPlayers} setSelectedPlayers={setSelectedPlayers}/>
       ) : (
-        <Selected></Selected>
+        <Selected selectedPlayers={selectedPlayers}></Selected>
       )}
 
       {/* <Available players_Data={players_Data} />

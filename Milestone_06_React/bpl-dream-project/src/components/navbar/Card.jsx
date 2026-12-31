@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { FaUser } from "react-icons/fa";
 import { FaRegFlag } from "react-icons/fa6";
 import { TiStarHalfOutline } from "react-icons/ti";
-const Card = ({ player, coin, setCoins }) => {
+const Card = ({ player, coin, setCoins , selectedPlayers , setSelectedPlayers }) => {
   const [isSelected, setIsSelected] = useState(false);
   // console.log(player.price);
   const handleChosePlayer = () => {
@@ -18,6 +18,7 @@ const Card = ({ player, coin, setCoins }) => {
         return ;
       }
        alert(`${player.playerName}'is selected'`);
+       setSelectedPlayers([...selectedPlayers,player]);
       
     }
   };

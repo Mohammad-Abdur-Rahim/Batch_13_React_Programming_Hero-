@@ -1,7 +1,7 @@
 import React from "react";
 import Card from "../navbar/Card";
 
-const Available = ({ players_Data ,setCoins ,coin }) => {
+const Available = ({ players_Data ,setCoins ,coin , selectedPlayers ,setSelectedPlayers}) => {
   console.log(players_Data);
 
 
@@ -10,7 +10,7 @@ const Available = ({ players_Data ,setCoins ,coin }) => {
     <>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-4 lg:gap-6 w-10/12 mx-auto py-5">
         {players_Data.map((player) => {
-          return <Card player={player} setCoins={setCoins} coin={coin}></Card >;
+          return <Card key={player.playerName} player={player} setCoins={setCoins} coin={coin} selectedPlayers={selectedPlayers} setSelectedPlayers={setSelectedPlayers}></Card >;
         })}
       </div>
     </>
