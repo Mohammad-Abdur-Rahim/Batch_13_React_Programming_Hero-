@@ -1,6 +1,7 @@
 import React from "react";
 import { RiDeleteBin6Line } from "react-icons/ri";
 import { FaUserAlt } from "react-icons/fa";
+import { toast } from "react-toastify";
 
 const Selected = ({ selectedPlayers, setSelectedPlayers, coin, setCoins }) => {
   console.log(selectedPlayers, "selected players");
@@ -10,13 +11,15 @@ const Selected = ({ selectedPlayers, setSelectedPlayers, coin, setCoins }) => {
     );
     setSelectedPlayers(filterPlayer);
     setCoins(coin + player.price);
+    toast.warning(`${player.playerName} Remove Item`);
   };
   return (
     <div>
-      {selectedPlayers.map((player) => {
+
+      {selectedPlayers.length === 0 ? <div className="w-10/12 mx-auto m-2 p-10 bg-amber-200 h-30 text-center text-2xl rounded"><h2>No Players Selected ..</h2></div> : selectedPlayers.map((player) => {
         return (
           <div
-            className="flex items-center gap-6 justify-between p-5 rounded-2xl border w-10/12 mx-auto my-10"
+            className="flex items-center gap-2 md:gap-6 justify-between p-2 md:p-5 rounded-2xl border w-10/12 mx-auto my-10"
             key={player.playerId}
           >
             <div className="flex items-center gap-4">
@@ -27,7 +30,7 @@ const Selected = ({ selectedPlayers, setSelectedPlayers, coin, setCoins }) => {
               />
               <div>
                 <h2 className="font-bold text-[#312001] flex items-center gap-3">
-                  {" "}
+                 
                   <FaUserAlt />
                   {player.playerName}
                 </h2>
@@ -36,7 +39,7 @@ const Selected = ({ selectedPlayers, setSelectedPlayers, coin, setCoins }) => {
             </div>
 
             <button
-              className="text-3xl text-red-700 font-semibold cursor-pointer"
+              className="text-xl md:text-3xl text-red-700 font-semibold cursor-pointer"
               onClick={() => handleDeleteSelectedPlayer(player)}
             >
               <RiDeleteBin6Line />
@@ -44,6 +47,7 @@ const Selected = ({ selectedPlayers, setSelectedPlayers, coin, setCoins }) => {
           </div>
         );
       })}
+      
     </div>
   );
 };

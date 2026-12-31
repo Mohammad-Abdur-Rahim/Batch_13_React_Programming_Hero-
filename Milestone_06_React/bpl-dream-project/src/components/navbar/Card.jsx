@@ -2,24 +2,30 @@ import React, { useState } from "react";
 import { FaUser } from "react-icons/fa";
 import { FaRegFlag } from "react-icons/fa6";
 import { TiStarHalfOutline } from "react-icons/ti";
-const Card = ({ player, coin, setCoins , selectedPlayers , setSelectedPlayers }) => {
+import { toast } from "react-toastify";
+const Card = ({
+  player,
+  coin,
+  setCoins,
+  selectedPlayers,
+  setSelectedPlayers,
+}) => {
   const [isSelected, setIsSelected] = useState(false);
   // console.log(player.price);
   const handleChosePlayer = () => {
     {
-     
       setIsSelected(!isSelected);
       let newCoin = coin - player.price;
-      if(newCoin >=0){
+      if (newCoin >= 0) {
         setCoins(coin - player.price);
-      }else{
-        alert('not avialable Money');
+      } else {
+        toast.warning("not avialable Money");
         setIsSelected(false);
-        return ;
+        return;
       }
-       alert(`${player.playerName}'is selected'`);
-       setSelectedPlayers([...selectedPlayers,player]);
-      
+
+      toast.success(`${player.playerName}'is selected'`);
+      setSelectedPlayers([...selectedPlayers, player]);
     }
   };
   return (
